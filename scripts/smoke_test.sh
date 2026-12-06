@@ -74,7 +74,7 @@ check "status is ok" "ok" \
   "$(python3 -c "import json;print(json.load(open('$TMP/h'))['status'])" 2>/dev/null || echo parse-error)"
 
 echo
-echo "Validation - all three form types"
+echo "Validation - every form type"
 for pair in "est:ESt" "ustva:UStVA" "zmdo:ZMDO"; do
   key="${pair%%:*}"; label="${pair#*:}"
   check "$label validates (datenart auto-detected)" "true" \
